@@ -1,3 +1,17 @@
+
 plugins {
-    id 'com.android.application' version '7.4.2' apply false
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.tvplayer.app'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId 'com.tvplayer.app'
+        minSdk 22
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+    }
 }
